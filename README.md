@@ -94,4 +94,4 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 
 ## Corrections
 
-- December 2026: the 1832 to 2019 candidate-level results were first credited to UK Parliament and the House of Commons Library. They were compiled by Resul Umit and first published on Harvard Dataverse (https://doi.org/10.7910/DVN/S83HOA); UK Parliament republishes them. The credit has been corrected here, on the map page, in the blog post and on the Zenodo record. No data or results changed.
+- 2026: the 1832 to 2019 candidate-level results were first credited to UK Parliament and the House of Commons Library. They were compiled by Resul Umit and first published on Harvard Dataverse (https://doi.org/10.7910/DVN/S83HOA); UK Parliament republishes them. The credit has been corrected here, on the map page, in the blog post and on the Zenodo record. No data or results changed.
