@@ -35,7 +35,7 @@ This repository holds the interactive page, the datasets, the computed results a
 
 ## How to rerun
 
-The scripts read the source bundles in place (retrieved 29 October 2026; paths in `code/common.py`): the UK Parliament results file (`download.csv` from github.com/ukparliament/uk-general-elections), the Commons Library candidate files for 2010 to 2024 and the notional 2019 results, Wikidata query results (members, constituencies, places), the Wikipedia election infoboxes, OS Open Names, GeoNames cities15000, Natural Earth and the ONS county outlines used in earlier projects.
+The scripts read the source bundles in place (retrieved 29 October 2026; paths in `code/common.py`): Resul Umit's candidate-level results for 1832 to 2019 as republished by UK Parliament (`download.csv` from github.com/ukparliament/uk-general-elections), the Commons Library candidate files for 2010 to 2024 and the notional 2019 results, Wikidata query results (members, constituencies, places), the Wikipedia election infoboxes, OS Open Names, GeoNames cities15000, Natural Earth and the ONS county outlines used in earlier projects.
 
 ```
 python3 code/01_match.py        # Parliament contests to Wikidata constituencies
@@ -57,7 +57,7 @@ It needs Python 3 with pandas, numpy, scipy, shapely, pyproj and matplotlib, and
 
 ## Method in brief
 
-- **Results**: candidate-level results 1832 to 2019 from UK Parliament; 2024 and notional 2019 (2024 boundaries) from the Commons Library.
+- **Results**: candidate-level results 1832 to 2019 compiled by Resul Umit (Harvard Dataverse, doi:10.7910/DVN/S83HOA), used in the copy republished by UK Parliament; 2024 and notional 2019 (2024 boundaries) from the Commons Library.
 - **Seats per constituency**: the number of members Wikidata records as elected for the constituency at that general election. Totals match the size of the House at every election (658 in 1832, 670 in 1885, 707 in 1918, 650 in 2024).
 - **Winners**: top candidates by votes, or every candidate in an unopposed return. Winners' surnames agree with Wikidata's members for 98.7% of 31,056 seats (1832 to 2019).
 - **Party families**: fifteen families (see `code/parties.py`); every candidate keeps the source's party label. Conservative, Liberal and Labour seat totals agree with the Wikipedia infobox within two seats in 111 of 130 comparisons; the larger gaps are grouping differences (Repeal and Whig members 1835 and 1837, Peelites, Independent Irish, the National Liberals of 1922 and of the 1950s).
@@ -74,13 +74,13 @@ It needs Python 3 with pandas, numpy, scipy, shapely, pyproj and matplotlib, and
 
 ## Sources and licences
 
-- UK General Elections Results 1832 to 2019, UK Parliament (https://api.parliament.uk/uk-general-elections; data https://github.com/ukparliament/uk-general-elections): Open Parliament Licence v3.0.
+- Umit, Resul (2022). UK House of Commons Election Results at Candidate Level. Harvard Dataverse. https://doi.org/10.7910/DVN/S83HOA: CC0 1.0. This is the source of all candidate-level results from 1832 to 2019. Retrieved 29 October 2026 as republished by UK Parliament in UK General Elections Results 1832 to 2019 (https://api.parliament.uk/uk-general-elections; data https://github.com/ukparliament/uk-general-elections).
 - House of Commons Library, Election Results (https://electionresults.parliament.uk/): 2010 to 2024 candidate results and notional 2019 results on the 2024 boundaries (Rallings and Thrasher, Professor David Denver, Nicholas Whyte, for Sky News, PA, BBC News and ITV News): Open Parliament Licence v3.0.
 - Wikidata: CC0. English Wikipedia (election infoboxes, used for the check): CC BY-SA 4.0.
 - OS Open Names (contains OS data © Crown copyright and database right 2026) and ONS county boundaries: Open Government Licence v3.0. GeoNames: CC BY 4.0. Natural Earth: public domain.
 - Base map and hill shading tiles: Esri.
 
-The data in `data/` and the text of the page are released under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Election results contain Parliamentary information licensed under the Open Parliament Licence v3.0. The code (`code/`, `release/` scripts) is released under the MIT licence (see `LICENSE`).
+The data in `data/` and the text of the page are released under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Election results for 1832 to 2019 were compiled by Resul Umit (Harvard Dataverse, CC0 1.0); results for 2024 contain Parliamentary information licensed under the Open Parliament Licence v3.0. The code (`code/`, `release/` scripts) is released under the MIT licence (see `LICENSE`).
 
 ## Related
 
@@ -91,3 +91,7 @@ The data in `data/` and the text of the page are released under CC BY-SA 4.0 (ht
 Hotham, T. (2026). Who Won Here? Every UK General Election since 1832 on One Map. Zenodo. https://doi.org/10.5281/zenodo.23761425
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## Corrections
+
+- December 2026: the 1832 to 2019 candidate-level results were first credited to UK Parliament and the House of Commons Library. They were compiled by Resul Umit and first published on Harvard Dataverse (https://doi.org/10.7910/DVN/S83HOA); UK Parliament republishes them. The credit has been corrected here, on the map page, in the blog post and on the Zenodo record. No data or results changed.

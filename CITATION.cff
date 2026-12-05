@@ -22,3 +22,14 @@ keywords:
   - "open data"
   - "Red Wall"
   - "Wikidata"
+references:
+  - type: dataset
+    title: "UK House of Commons Election Results at Candidate Level"
+    authors:
+      - family-names: Umit
+        given-names: Resul
+    year: 2022
+    publisher:
+      name: "Harvard Dataverse"
+    doi: "10.7910/DVN/S83HOA"
+    notes: "Source of all candidate-level results from 1832 to 2019, used as republished by UK Parliament."

@@ -10,7 +10,7 @@ I mapped every UK general election from the 1832 Reform Act to 2024, with each s
 
 ## Source comment
 
-Source: UK General Elections Results 1832 to 2019, UK Parliament (candidate-level results, github.com/ukparliament/uk-general-elections), and House of Commons Library Election Results (2024 results and notional 2019 results on the 2024 boundaries), both Open Parliament Licence v3.0; Wikidata (members elected per seat at each election, constituency coordinates, CC0); OS Open Names (Open Government Licence v3.0); GeoNames (CC BY 4.0); Natural Earth (public domain). Seat totals checked against Wikipedia's election articles (CC BY-SA 4.0).
+Source: Resul Umit, UK House of Commons Election Results at Candidate Level, Harvard Dataverse, doi:10.7910/DVN/S83HOA (candidate-level results 1832 to 2019, CC0, used as republished by UK Parliament at github.com/ukparliament/uk-general-elections), and House of Commons Library Election Results (2024 results and notional 2019 results on the 2024 boundaries, Open Parliament Licence v3.0); Wikidata (members elected per seat at each election, constituency coordinates, CC0); OS Open Names (Open Government Licence v3.0); GeoNames (CC BY 4.0); Natural Earth (public domain). Seat totals checked against Wikipedia's election articles (CC BY-SA 4.0).
 
 Tools: Python (pandas, numpy, scipy, shapely, pyproj, matplotlib), Leaflet for the interactive map.
 

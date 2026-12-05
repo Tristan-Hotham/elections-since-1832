@@ -48,7 +48,7 @@ ax.set_xlim(-.6, len(E) - .4); ax.set_ylim(0, 1); ax.axis('off')
 fig.text(.05, .175, 'Share of seats by party family, every election 1832 to 2024', family=MONO, size=11.5, color=MUT)
 for i, e in [(0, '1832'), (E.index('1885'), '1885'), (E.index('1918'), '1918'), (E.index('1950'), '1950'), (E.index('1983'), '1983'), (len(E) - 1, '2024')]:
     fig.text(.05 + .9 * (i + .5) / len(E), .110, e, family=MONO, size=10.5, color=MUT, ha='center', va='top')
-fig.text(.05, .078, 'Data: UK General Elections Results 1832 to 2019, UK Parliament; House of Commons Library Election Results (2024, notional 2019);\nOpen Parliament Licence v3.0. Members per seat and constituency points: Wikidata (CC0). Places: OS Open Names (OGL v3), Natural Earth.',
+fig.text(.05, .078, 'Data: Resul Umit, UK House of Commons Election Results (Harvard Dataverse, 1832 to 2019, via UK Parliament); House of Commons Library\nElection Results (2024, notional 2019). Members per seat and constituency points: Wikidata (CC0). Places: OS Open Names (OGL v3), Natural Earth.',
          family=MONO, size=9.6, color=MUT, va='top', linespacing=1.5)
 fig.text(.05, .038, 'Dots are constituency points spread apart, not boundaries. Analysis and chart: Tristan Hotham, with Python and matplotlib.',
          family=MONO, size=9.6, color=FG, va='top')
