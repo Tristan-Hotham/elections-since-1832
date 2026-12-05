@@ -4,7 +4,7 @@ Every United Kingdom general election from 1832 to 2024 on one map you can play 
 
 **Interactive version:** https://maps.tristanhotham.com/elections-since-1832/
 
-**Paper:** https://doi.org/10.5281/zenodo.23761425
+**Paper:** https://doi.org/10.5281/zenodo.23761424
 
 This repository holds the interactive page, the datasets, the computed results and the analysis code for a data study by Dr Tristan Hotham (Independent researcher).
 
@@ -88,7 +88,7 @@ The data in `data/` and the text of the page are released under CC BY-SA 4.0 (ht
 
 ## Citation
 
-Hotham, T. (2026). Who Won Here? Every UK General Election since 1832 on One Map. Zenodo. https://doi.org/10.5281/zenodo.23761425
+Hotham, T. (2026). Who Won Here? Every UK General Election since 1832 on One Map. Zenodo. https://doi.org/10.5281/zenodo.23761424
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
 
